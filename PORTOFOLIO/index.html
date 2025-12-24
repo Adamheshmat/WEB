@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adam Heshmat — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">ADAM <span>HESHMAT</span></div>
+      <nav class="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Adam Heshmat</h1>
+      <p class="subtitle">Computer Engineering student • Cairo, Egypt</p>
+      <div class="actions">
+        <a class="btn" href="https://www.linkedin.com/in/adam-heshmat-172a90348" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="assets/Adam-Heshmat-Resume.pdf" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Undergraduate engineer focused on practical software projects and data systems. Interested in ML, systems, and clean UI.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Languages</h3>
+          <p>C++, Java, JavaScript, C#, HTML, SQL, Python</p>
+        </div>
+        <div class="card">
+          <h3>Tools</h3>
+          <p>Visual Studio, MySQL, Word, PowerPoint, Streamlit</p>
+        </div>
+        <div class="card">
+          <h3>Core</h3>
+          <p>Algorithms, Data Structures, OOP, RAG, Vector DBs</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <input id="filter" class="filter" placeholder="Filter by tag (e.g. python, java)">
+      <div id="projectList" class="grid">
+        <article class="card" data-tags="python ml">
+          <h3>Price Prediction ML Model</h3>
+          <p>SVR, Random Forest, XGBoost with preprocessing and cross-validation.</p>
+          <div class="tags"><span>python</span><span>ml</span></div>
+        </article>
+        <article class="card" data-tags="c# sql">
+          <h3>Vehicle Renting System</h3>
+          <p>Relational schema and desktop GUI.</p>
+          <div class="tags"><span>c#</span><span>sql</span></div>
+        </article>
+        <article class="card" data-tags="cpp ds">
+          <h3>Social Network System</h3>
+          <p>Graph-based recommendations using BFS/DFS.</p>
+          <div class="tags"><span>cpp</span><span>ds</span></div>
+        </article>
+        <article class="card" data-tags="java gui">
+          <h3>E-Commerce Website</h3>
+          <p>Java + JavaFX app with secure auth.</p>
+          <div class="tags"><span>java</span><span>gui</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:adamheshmatmakram@gmail.com">adamheshmatmakram@gmail.com</a></p>
+      <p>Phone: 01203360193</p>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> Adam Heshmat</footer>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
